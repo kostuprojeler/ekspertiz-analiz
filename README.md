@@ -1,4 +1,4 @@
-Ekspertiz Analiz
+###Ekspertiz Analiz
 
 Trafik kazası sonrası sigorta hasar dosyalarını ön incelemeden geçiren bir web uygulaması. Kaza tutanağı ve ekspertiz raporunu okuyup plaka, taraflar ve hasar kalemlerini çıkarıyor, kusur oranı ve tazminat için bir öneri hazırlıyor. Kararı vermiyor, onu hasar uzmanı veriyor.
 
