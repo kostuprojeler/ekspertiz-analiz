@@ -1,49 +1,11 @@
-# Sigorta Hasar Dosyası Analizörü
+Ekspertiz Analiz
 
-Yüklenen kaza tutanağı ve ekspertiz raporlarından yapılandırılmış veri çıkaran, kusur oranı ve tazminat için **öneri** üreten, kararı **insana bırakan** ön analiz aracı.
+Trafik kazası sonrası sigorta hasar dosyalarını ön incelemeden geçiren bir web uygulaması. Kaza tutanağı ve ekspertiz raporunu okuyup plaka, taraflar ve hasar kalemlerini çıkarıyor, kusur oranı ve tazminat için bir öneri hazırlıyor. Kararı vermiyor, onu hasar uzmanı veriyor.
 
-> Durum: iskelet (Aralık 2026). Bu README, `week10/proje_readme_sablonu.md` yapısına göre doldurulacak.
-
-## Demo
-- URL: _yakında_
-- Video (≤ 2 dk): _yakında_
-
-## Kurulum (hedef: 5 dakika)
-```bash
-git clone <repo>
-cd <repo>
-python -m venv .venv && source .venv/bin/activate
-pip install -r requirements.txt
-cp .env.example .env   # anahtarları doldur
-pytest
-```
-
-## Mimari
-_Diyagram eklenecek._ Akış: belge yükleme → metin çıkarma → LLM ile alan çıkarımı (Pydantic doğrulama) → mevzuat RAG (kaynak atıflı) → deterministik tazminat hesabı → insan onayı ekranı.
-
-Tasarım ilkesi: LLM **çıkarır ve açıklar**, tutarı **kod hesaplar**, kararı **insan verir**.
-
-## Eval
-| Tarih | N vaka | Zorlayıcı | Geçme oranı | Hakem |
-|---|---|---|---|---|
-| _henüz yok_ | | | | |
-
-## Maliyet
-| Kalem | İstek başı | 1.000 kullanıcı/ay |
-|---|---|---|
-| _maliyet_hesapla.py ile doldurulacak_ | | |
-
-## Güvenlik ve yönetişim
-- EU AI Act sınıfı: _gerekçeyle yazılacak_
-- KVKK: gerçek veri yok, tüm belgeler Faker ile sentetik
-- İnsan onayı: sistem karar vermez, öneri üretir
-- Prompt injection: belge içeriği talimat değil veri olarak işlenir
-
-## AI kullanımı
-_Hangi araçlar, hangi işler; ajanın en az bir hatası ve düzeltmemiz._
-
-## Sınırlar
-_Soğuk başlangıç süresi, desteklenen belge türleri, bilinen hatalar._
-
-## Lisans
-MIT
+Nasıl çalışacak
+Kullanıcı bir tutanak veya ekspertiz raporu yükler.
+Model belgeden plaka, taraflar ve hasar kalemlerini çıkarır.
+Çıkan veri schemas.py içindeki kurallardan geçer. Mesela kusur oranları toplamı 100 değilse veya kalemler toplam tutarı tutmuyorsa reddedilir.
+İlgili mevzuat maddeleri bulunur, öneri bu maddelere atıfla yazılır.
+Tazminat tutarını model değil, normal bir Python fonksiyonu hesaplar.
+Sonuç uzmanın önüne onay için gelir. Onaylamadan hiçbir şey kesinleşmez.
