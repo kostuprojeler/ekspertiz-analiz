@@ -1,0 +1,37 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test-ve-eval:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Repoyu çek
+        uses: actions/checkout@v4
+
+      - name: Python 3.12 kur
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Bağımlılıkları yükle
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Ağsız birim ve bütünleştirme testlerini koş (pytest)
+        run: pytest -v
+
+      - name: Çevrimdışı eval setini koş (35 vaka)
+        run: python eval/eval_kos.py --mode offline
+
+      - name: Red team güvenlik kontrollerini koş (10 saldırı)
+        run: python eval/red_team.py
+
+      - name: Hakem kalibrasyonu çevrimdışı kontrolünü koş (10 örnek)
+        run: python eval/hakem_kalibrasyon.py --mode offline
