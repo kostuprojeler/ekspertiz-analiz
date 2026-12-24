@@ -4,3 +4,4 @@ openai
 python-dotenv
 faker
 streamlit
+pandas

@@ -3,4 +3,7 @@
 __pycache__/
 *.pyc
 .pytest_cache/
+.idea/
+logs/
+TESLIM.pdf
 data/gercek/
