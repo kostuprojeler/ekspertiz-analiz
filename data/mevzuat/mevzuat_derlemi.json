@@ -1,0 +1,146 @@
+[
+  {
+    "kod": "KTK md. 84/a",
+    "baslik": "Asli Kusur - Kırmızı Işık veya Dur İşaretinde Geçme",
+    "kaynak": "2918 sayılı Karayolları Trafik Kanunu, Madde 84/a",
+    "metin": "Kırmızı ışıklı trafik işaretinde veya yetkili memurun dur işaretinde geçmek trafik kazalarında asli kusur sayılan hallerdendir. Işıklı işaret cihazına uymayarak kavşağa giren ve kazaya sebebiyet veren sürücü kural olarak asli kusurludur.",
+    "anahtar_kelimeler": ["kırmızı ışık", "trafik ışığı", "dur işareti", "asli kusur", "kavşak", "ışık ihlali"],
+    "tipik_kusur_notu": "İhlali yapan sürücü kural olarak %100 asli kusurlu değerlendirilir; karşı tarafın hız/dikkat ihlali varsa oran paylaşımı uzman takdirindedir."
+  },
+  {
+    "kod": "KTK md. 84/b",
+    "baslik": "Asli Kusur - Taşıt Giremez veya Ters Yöne Girme",
+    "kaynak": "2918 sayılı Karayolları Trafik Kanunu, Madde 84/b",
+    "metin": "Taşıt giremez trafik işareti bulunan karayoluna veya bölünmüş karayolunda karşı yönden gelen trafiğin kullandığı şerit ya da bağlantı yoluna (ters yöne) girmek asli kusur sayılır.",
+    "anahtar_kelimeler": ["ters yön", "taşıt giremez", "tek yön", "karşı şerit", "asli kusur"],
+    "tipik_kusur_notu": "Ters yöne giren sürücü kural olarak %100 asli kusurlu kabul edilir."
+  },
+  {
+    "kod": "KTK md. 84/c",
+    "baslik": "Asli Kusur - İkiden Fazla Şeritli Yolda Karşı Şeride Girme",
+    "kaynak": "2918 sayılı Karayolları Trafik Kanunu, Madde 84/c",
+    "metin": "İkiden fazla şeritli taşıt yollarında karşı yönden gelen trafiğin kullandığı şerit veya yol bölümüne girmek asli kusur sayılan hallerdendir.",
+    "anahtar_kelimeler": ["karşı şerit", "şerit ihlali", "çift şerit", "bölünmüş yol", "asli kusur"],
+    "tipik_kusur_notu": "Karşı yön şeridine geçen sürücü kural olarak %100 asli kusurlu değerlendirilir."
+  },
+  {
+    "kod": "KTK md. 84/d",
+    "baslik": "Asli Kusur - Arkadan Çarpma",
+    "kaynak": "2918 sayılı Karayolları Trafik Kanunu, Madde 84/d",
+    "metin": "Arkadan çarpma, trafik kazalarında sürücü kusurlarının tespitinde asli kusur sayılan hallerdendir. Sürücüler önlerindeki araçları güvenli ve yeterli bir mesafeden izlemek zorundadır (KTK md. 56).",
+    "anahtar_kelimeler": ["arkadan çarpma", "takip mesafesi", "arka tampon", "ani fren", "asli kusur"],
+    "tipik_kusur_notu": "Arkadan çarpan sürücü kural olarak %100 asli kusurludur; öndeki aracın zorunlu neden olmadan ani durması gibi istisnai durumlarda kusur paylaşımı (%75/%25) uzman tarafından değerlendirilir."
+  },
+  {
+    "kod": "KTK md. 84/e",
+    "baslik": "Asli Kusur - Geçme Yasağı Olan Yerde Sollama",
+    "kaynak": "2918 sayılı Karayolları Trafik Kanunu, Madde 84/e",
+    "metin": "Geçme yasağı olan yerlerde öndeki aracı geçmek (hatalı sollama) asli kusur sayılır. Sollama manevrasının yasaklandığı kesimlerde veya görüş yetersizliğinde sollama yapan sürücü asli kusurludur.",
+    "anahtar_kelimeler": ["sollama", "geçme yasağı", "hatalı sollama", "düz çizgi", "asli kusur"],
+    "tipik_kusur_notu": "Yasak yerde sollama yapan sürücü kural olarak %100 asli kusurludur."
+  },
+  {
+    "kod": "KTK md. 84/f",
+    "baslik": "Asli Kusur - Doğrultu Değiştirme (Dönüş) Manevralarını Yanlış Yapma",
+    "kaynak": "2918 sayılı Karayolları Trafik Kanunu, Madde 84/f",
+    "metin": "Doğrultu değiştirme (sağa/sola dönüş veya U dönüşü) manevralarını yanlış yapmak asli kusur sayılan hallerdendir. Dönüş yapacak sürücü uygun şeride girmeli, işaret vermeli ve geçiş hakkı olan araçları beklemelidir.",
+    "anahtar_kelimeler": ["dönüş", "sola dönüş", "sağa dönüş", "u dönüşü", "doğrultu değiştirme", "manevra", "asli kusur"],
+    "tipik_kusur_notu": "Hatalı dönüş yapan sürücü kural olarak %75-%100 arası asli kusurlu değerlendirilir."
+  },
+  {
+    "kod": "KTK md. 84/g",
+    "baslik": "Asli Kusur - Şeride Tecavüz Etme",
+    "kaynak": "2918 sayılı Karayolları Trafik Kanunu, Madde 84/g",
+    "metin": "Şeride tecavüz etme (şerit izleme ve şerit değiştirme kurallarına uymama) asli kusur sayılan hallerdendir. Sürücüler şerit değiştirmeden önce geçecekleri şeritteki araçların güvenle geçişini beklemek zorundadır.",
+    "anahtar_kelimeler": ["şeride tecavüz", "şerit değiştirme", "şerit ihlali", "sinyal vermeden", "yandan çarpma", "asli kusur"],
+    "tipik_kusur_notu": "Kontrolsüz şerit değiştiren sürücü kural olarak %100 asli kusurludur; her iki araç aynı anda şerit değiştiriyorsa %50-%50 paylaşım değerlendirilebilir."
+  },
+  {
+    "kod": "KTK md. 84/h",
+    "baslik": "Asli Kusur - Kavşaklarda Geçiş Önceliğine Uymama",
+    "kaynak": "2918 sayılı Karayolları Trafik Kanunu, Madde 84/h",
+    "metin": "Kavşaklarda geçiş önceliğine uymamak asli kusur sayılır. Tali yoldan ana yola çıkan sürücü ana yoldaki araçlara, kontrolsüz kavşakta ise soldaki sürücü sağdan gelen araca yol vermek zorundadır (KTK md. 57).",
+    "anahtar_kelimeler": ["kavşak", "geçiş önceliği", "tali yol", "ana yol", "sağdan gelen", "yol ver", "asli kusur"],
+    "tipik_kusur_notu": "Geçiş önceliğine uymayan sürücü kural olarak %75-%100 arası asli kusurlu değerlendirilir."
+  },
+  {
+    "kod": "KTK md. 84/i",
+    "baslik": "Asli Kusur - Yolun Dar Olduğu Yerlerde Geçiş Önceliğine Uymama",
+    "kaynak": "2918 sayılı Karayolları Trafik Kanunu, Madde 84/i",
+    "metin": "Kaplamanın dar olduğu yerlerde geçiş önceliğine uymamak asli kusur sayılan hallerdendir.",
+    "anahtar_kelimeler": ["dar yol", "kaplama", "geçiş önceliği", "daralan yol", "asli kusur"],
+    "tipik_kusur_notu": "Dar geçitte geçiş önceliğine uymayan sürücü asli kusurlu sayılır."
+  },
+  {
+    "kod": "KTK md. 84/j",
+    "baslik": "Asli Kusur - Manevraları Düzenleyen Genel Şartlara Uymama",
+    "kaynak": "2918 sayılı Karayolları Trafik Kanunu, Madde 84/j",
+    "metin": "Manevraları düzenleyen genel şartlara uymamak (örneğin kontrolsüz geri gitme, park yerinden veya mülkten yola çıkarken trafiği tehlikeye düşürme) asli kusur sayılan hallerdendir.",
+    "anahtar_kelimeler": ["geri gitme", "geri manevra", "park yerinden çıkış", "manevra", "otopark çıkışı", "asli kusur"],
+    "tipik_kusur_notu": "Geri manevra veya park yerinden çıkış sırasında çarpan sürücü kural olarak %100 asli kusurludur."
+  },
+  {
+    "kod": "KTK md. 84/l",
+    "baslik": "Asli Kusur - Park Edilmiş veya Duran Araçlara Çarpma",
+    "kaynak": "2918 sayılı Karayolları Trafik Kanunu, Madde 84/l",
+    "metin": "Kurallara uygun olarak park edilmiş veya duran araçlara çarpmak asli kusur sayılan hallerdendir.",
+    "anahtar_kelimeler": ["park halindeki araç", "park edilmiş", "duran araç", "park halinde çarpma", "asli kusur"],
+    "tipik_kusur_notu": "Kurallara uygun park edilmiş araca çarpan sürücü %100 asli kusurludur; araç yasak yere/tedbirsiz park edilmişse (KTK md. 84/k) kusur paylaşımı uzman tarafından değerlendirilir."
+  },
+  {
+    "kod": "KTK md. 47",
+    "baslik": "Trafik İşaretlerine Uyma Zorunluluğu",
+    "kaynak": "2918 sayılı Karayolları Trafik Kanunu, Madde 47",
+    "metin": "Karayollarından faydalananlar; trafik görevlilerinin uyarı ve işaretlerine, ışıklı ve sesli trafik işaretlerine, trafik işaret levhalarına ve yol çizgilerine sırasıyla uymak zorundadır.",
+    "anahtar_kelimeler": ["trafik işareti", "levha", "dur levhası", "yol ver levhası", "ışıklı işaret"],
+    "tipik_kusur_notu": "İşaret ve levha ihlali kusur değerlendirmesinde asli/tali dayanak oluşturur."
+  },
+  {
+    "kod": "KTK md. 52",
+    "baslik": "Hızın Gerekli Şartlara Uygunluğu",
+    "kaynak": "2918 sayılı Karayolları Trafik Kanunu, Madde 52",
+    "metin": "Sürücüler kavşaklara yaklaşırken, dönemeçlere girerken, tepe üstlerine yaklaşırken, yaya geçitlerinde ve yol/hava/trafik şartlarının gerektirdiği hallerde hızlarını azaltmak ve aracın hızını görüş, yol ve trafik durumuna uydurmak zorundadır.",
+    "anahtar_kelimeler": ["hız", "aşırı hız", "kavşağa yaklaşırken", "yağışlı hava", "kaygan zemin", "fren mesafesi"],
+    "tipik_kusur_notu": "Tek başına KTK md. 84 listesinde yer almasa da karşı tarafın asli kusuru yanında tali kusur (%25) veya paylaşım gerekçesi olarak değerlendirilir."
+  },
+  {
+    "kod": "KTK md. 56",
+    "baslik": "Şerit İzleme, Gelen Trafikle Karşılaşma ve Takip Mesafesi",
+    "kaynak": "2918 sayılı Karayolları Trafik Kanunu, Madde 56",
+    "metin": "Sürücüler şerit izleme ve değiştirme kurallarına uymak, işaret vermeden şerit değiştirmemek ve önlerindeki araçları güvenli ve yeterli bir mesafeden takip etmek zorundadır.",
+    "anahtar_kelimeler": ["şerit izleme", "takip mesafesi", "sinyal", "şerit değiştirme", "arkadan çarpma"],
+    "tipik_kusur_notu": "KTK md. 84/d ve md. 84/g ile birlikte değerlendirilir."
+  },
+  {
+    "kod": "KTK md. 57",
+    "baslik": "Kavşaklarda Geçiş Hakkı",
+    "kaynak": "2918 sayılı Karayolları Trafik Kanunu, Madde 57",
+    "metin": "Kavşaklara yaklaşan sürücüler yavaşlamak, dikkatli olmak ve geçiş hakkı olan araçların önce geçmesine imkan vermek zorundadır. Kontrolsüz kavşaklarda bütün sürücüler sağdan gelen araçlara, tali yoldan ana yola çıkanlar ana yoldaki araçlara, dönel kavşak dışındaki sürücüler kavşak içindeki araçlara yol verir.",
+    "anahtar_kelimeler": ["kavşak", "dönel kavşak", "sağdan gelen", "tali yol", "ana yol", "geçiş hakkı"],
+    "tipik_kusur_notu": "KTK md. 84/h ile birlikte kavşak kazalarının temel dayanağıdır."
+  },
+  {
+    "kod": "KTK md. 67",
+    "baslik": "Manevraları Düzenleyen Kurallar",
+    "kaynak": "2918 sayılı Karayolları Trafik Kanunu, Madde 67",
+    "metin": "Sürücülerin park yerinden çıkış, geri gitme, dönüş ve benzeri manevralarda diğer yol kullanıcılarını tehlikeye düşürmemesi esastır. Trafik güvenliğini tehlikeye sokacak şekilde ani ve kontrolsüz manevra yapılamaz.",
+    "anahtar_kelimeler": ["manevra", "geri gitme", "park çıkışı", "ani manevra", "tehlikeli hareket"],
+    "tipik_kusur_notu": "KTK md. 84/j ile birlikte değerlendirilir."
+  },
+  {
+    "kod": "ZMSS Genel Şartları md. A.5",
+    "baslik": "Zorunlu Trafik Sigortası Maddi Zararlar ve Değer Kaybı Teminatı",
+    "kaynak": "Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları, Madde A.5 (Resmî Gazete)",
+    "metin": "Maddi zararlar teminatı, hak sahibinin araçta meydana gelen doğrudan onarım zararını ve kaza sonucu oluşan araç değer kaybını poliçe teminat limitleri dahilinde ve sigortalının kusuru oranında kapsar. Tazminat tutarı poliçe limitini aşamaz.",
+    "anahtar_kelimeler": ["tazminat", "maddi zarar", "değer kaybı", "poliçe limiti", "teminat", "trafik sigortası", "kusur oranı"],
+    "tipik_kusur_notu": "Ödenecek tazminat kusur oranı, muafiyet ve poliçe tavan limiti dikkate alınarak deterministik olarak hesaplanır."
+  },
+  {
+    "kod": "ZMSS Genel Şartları Ek-1",
+    "baslik": "Değer Kaybı ve Eksper Raporu Esasları",
+    "kaynak": "Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları, Ek-1 [güncel tebliğ katsayıları doğrulanacak]",
+    "metin": "Araç hasarı ve değer kaybı tespiti ruhsatlı sigorta eksperleri tarafından yapılır. Hesaplamada aracın rayiç değeri, yaşı, kilometresi, hasar gören parçaların niteliği (orijinal parça, değişim/boya) ve geçmiş hasar geçmişi dikkate alınır. Nihai tazminat ve değer kaybı tutarı uzman onayı ile kesinleşir.",
+    "anahtar_kelimeler": ["eksper", "ekspertiz raporu", "değer kaybı", "parça", "işçilik", "boya", "değişim", "rayiç"],
+    "tipik_kusur_notu": "Sistem değer kaybı için nihai karar vermez; yalnızca eksper raporundaki kalemleri ayrıştırıp ön hesap sunar."
+  }
+]
