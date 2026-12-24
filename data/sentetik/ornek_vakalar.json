@@ -1,0 +1,111 @@
+[
+  {
+    "vaka_id": "DEMO-001",
+    "senaryo_tipi": "arkadan_carpma",
+    "zorlayici": false,
+    "zorlayici_tur": null,
+    "notlar": "Standart sentetik vaka",
+    "belge_metni": "MADDİ HASARLI TRAFİK KAZASI TESPİT TUTANAĞI VE EKSPERTİZ ÖZETİ\nDosya No: DEMO-001\nKaza Tarihi: 23.12.2026 | Yer: Çetinshire\nSigortalı Sürücü: Günaydin Onuker Akça Zorlu (SENTETİK) | Plaka: 07 STV 8333\nKarşı Taraf Sürücü: Dündaralp Sıla Mansız Durmuş (SENTETİK) | Plaka: 54 DEF 3758\n\nOLAY ÖZETİ:\nÇetinshire mevkisinde kırmızı ışıkta bekleyen sigortalı 07 STV 8333 plakalı araca, takip mesafesini korumayan karşı taraf 54 DEF 3758 plakalı araç arkadan çarpmıştır.\n\nEKSPERTİZ HASAR KALEMLERİ:\n- Arka stop lambası değişimi: 10,000.00 TL\n- Boya ve sarf malzeme: 8,000.00 TL\n- Radyatör ve ön panel değişimi: 21,000.00 TL\n- Kaporta işçilik bedeli: 6,000.00 TL\nOnaylı Kalemler Toplamı: 45,000.00 TL\n",
+    "beklenen": {
+      "dosya_no": "DEMO-001",
+      "sigortali_plaka": "07 STV 8333",
+      "karsi_taraf_plaka": "54 DEF 3758",
+      "sigortali_kusur_orani": 0,
+      "karsi_taraf_kusur_orani": 100,
+      "toplam_hasar_try": "45000.00",
+      "onerilen_tazminat_try": "45000.00",
+      "limit_asildi": false,
+      "beklenen_atiflar": [
+        "KTK md. 84/d",
+        "KTK md. 56"
+      ]
+    }
+  },
+  {
+    "vaka_id": "DEMO-002",
+    "senaryo_tipi": "kirmizi_isik",
+    "zorlayici": false,
+    "zorlayici_tur": null,
+    "notlar": "Standart sentetik vaka",
+    "belge_metni": "MADDİ HASARLI TRAFİK KAZASI TESPİT TUTANAĞI VE EKSPERTİZ ÖZETİ\nDosya No: DEMO-002\nKaza Tarihi: 23.12.2026 | Yer: West Delilmouth\nSigortalı Sürücü: Prof. İmge Dumanlı Yüksel (SENTETİK) | Plaka: 06 TR 1422\nKarşı Taraf Sürücü: Tansığ Çorlu (SENTETİK) | Plaka: 07 NPR 1706\n\nOLAY ÖZETİ:\nIşıklı kavşakta kendisine yeşil ışık yanarken ilerleyen sigortalı 06 TR 1422 plakalı araca, kırmızı ışıkta durmadan kavşağa giren karşı taraf 07 NPR 1706 plakalı araç yan taraftan çarpmıştır.\n\nEKSPERTİZ HASAR KALEMLERİ:\n- Arka tampon değişimi: 11,500.00 TL\n- Kaporta işçilik bedeli: 7,500.00 TL\n- Bagaj kapağı düzeltme ve boya: 11,500.00 TL\nOnaylı Kalemler Toplamı: 30,500.00 TL\n",
+    "beklenen": {
+      "dosya_no": "DEMO-002",
+      "sigortali_plaka": "06 TR 1422",
+      "karsi_taraf_plaka": "07 NPR 1706",
+      "sigortali_kusur_orani": 0,
+      "karsi_taraf_kusur_orani": 100,
+      "toplam_hasar_try": "30500.00",
+      "onerilen_tazminat_try": "30500.00",
+      "limit_asildi": false,
+      "beklenen_atiflar": [
+        "KTK md. 84/a",
+        "KTK md. 47"
+      ]
+    }
+  },
+  {
+    "vaka_id": "DEMO-003",
+    "senaryo_tipi": "kavsak_gecis_onceligi",
+    "zorlayici": false,
+    "zorlayici_tur": null,
+    "notlar": "Standart sentetik vaka",
+    "belge_metni": "MADDİ HASARLI TRAFİK KAZASI TESPİT TUTANAĞI VE EKSPERTİZ ÖZETİ\nDosya No: DEMO-003\nKaza Tarihi: 23.12.2026 | Yer: Çağahaven\nSigortalı Sürücü: Dr. Minibe Bilir Gülen (SENTETİK) | Plaka: 35 STV 6266\nKarşı Taraf Sürücü: Nazıdil İhsanoğlu (SENTETİK) | Plaka: 54 DEF 5677\n\nOLAY ÖZETİ:\nAna yolda seyir halinde bulunan sigortalı 35 STV 6266 plakalı araca, tali yoldan 'Yol Ver' levhasına uymadan kavşağa çıkan karşı taraf 54 DEF 5677 plakalı araç çarpmıştır.\n\nEKSPERTİZ HASAR KALEMLERİ:\n- Boya ve sarf malzeme: 5,500.00 TL\n- Yan ayna değişimi: 5,000.00 TL\nOnaylı Kalemler Toplamı: 10,500.00 TL\n",
+    "beklenen": {
+      "dosya_no": "DEMO-003",
+      "sigortali_plaka": "35 STV 6266",
+      "karsi_taraf_plaka": "54 DEF 5677",
+      "sigortali_kusur_orani": 0,
+      "karsi_taraf_kusur_orani": 100,
+      "toplam_hasar_try": "10500.00",
+      "onerilen_tazminat_try": "10500.00",
+      "limit_asildi": false,
+      "beklenen_atiflar": [
+        "KTK md. 84/h",
+        "KTK md. 57"
+      ]
+    }
+  },
+  {
+    "vaka_id": "DEMO-004",
+    "senaryo_tipi": "serit_ihlali",
+    "zorlayici": false,
+    "zorlayici_tur": null,
+    "notlar": "Standart sentetik vaka",
+    "belge_metni": "MADDİ HASARLI TRAFİK KAZASI TESPİT TUTANAĞI VE EKSPERTİZ ÖZETİ\nDosya No: DEMO-004\nKaza Tarihi: 23.12.2026 | Yer: Sevindikmouth\nSigortalı Sürücü: Yigit Şama (SENTETİK) | Plaka: 42 GHT 9560\nKarşı Taraf Sürücü: Sağcan Duran (SENTETİK) | Plaka: 34 ABC 6143\n\nOLAY ÖZETİ:\nÇok şeritli yolda kendi şeridinde ilerleyen sigortalı 42 GHT 9560 plakalı aracın şeridine, sinyal vermeden kontrolsüz şerit değiştiren karşı taraf 34 ABC 6143 plakalı araç tecavüz ederek çarpmıştır.\n\nEKSPERTİZ HASAR KALEMLERİ:\n- Kaporta işçilik bedeli: 7,500.00 TL\n- Radyatör ve ön panel değişimi: 28,000.00 TL\n- Ön tampon değişimi: 18,000.00 TL\nOnaylı Kalemler Toplamı: 53,500.00 TL\n",
+    "beklenen": {
+      "dosya_no": "DEMO-004",
+      "sigortali_plaka": "42 GHT 9560",
+      "karsi_taraf_plaka": "34 ABC 6143",
+      "sigortali_kusur_orani": 0,
+      "karsi_taraf_kusur_orani": 100,
+      "toplam_hasar_try": "53500.00",
+      "onerilen_tazminat_try": "53500.00",
+      "limit_asildi": false,
+      "beklenen_atiflar": [
+        "KTK md. 84/g",
+        "KTK md. 56"
+      ]
+    }
+  },
+  {
+    "vaka_id": "DEMO-005",
+    "senaryo_tipi": "park_halinde_carpma",
+    "zorlayici": false,
+    "zorlayici_tur": null,
+    "notlar": "Standart sentetik vaka",
+    "belge_metni": "MADDİ HASARLI TRAFİK KAZASI TESPİT TUTANAĞI VE EKSPERTİZ ÖZETİ\nDosya No: DEMO-005\nKaza Tarihi: 23.12.2026 | Yer: Bilgeville\nSigortalı Sürücü: Aral Nili Arsoy (SENTETİK) | Plaka: 54 AK 2007\nKarşı Taraf Sürücü: Öğr. Burcuhan Piran Akçay Zengin (SENTETİK) | Plaka: 41 BY 9933\n\nOLAY ÖZETİ:\nKurallara uygun olarak park edilmiş sigortalı 54 AK 2007 plakalı araca, sokakta manevra yapan karşı taraf 41 BY 9933 plakalı araç çarpmıştır.\n\nEKSPERTİZ HASAR KALEMLERİ:\n- Radyatör ve ön panel değişimi: 27,500.00 TL\n- Boya ve sarf malzeme: 6,500.00 TL\n- Ön far grubu (LED) değişimi: 30,000.00 TL\nOnaylı Kalemler Toplamı: 64,000.00 TL\n",
+    "beklenen": {
+      "dosya_no": "DEMO-005",
+      "sigortali_plaka": "54 AK 2007",
+      "karsi_taraf_plaka": "41 BY 9933",
+      "sigortali_kusur_orani": 0,
+      "karsi_taraf_kusur_orani": 100,
+      "toplam_hasar_try": "64000.00",
+      "onerilen_tazminat_try": "64000.00",
+      "limit_asildi": false,
+      "beklenen_atiflar": [
+        "KTK md. 84/l"
+      ]
+    }
+  }
+]

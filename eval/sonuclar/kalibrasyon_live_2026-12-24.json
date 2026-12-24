@@ -1,0 +1,71 @@
+{
+  "mod": "live",
+  "model": "openrouter/free",
+  "tarih": "2026-12-24",
+  "zaman_iso": "2026-12-24T19:09:26.449877+00:00",
+  "ornek_sayisi": 10,
+  "tam_uyum_orani": 0.8,
+  "cohen_kappa": 0.6154,
+  "detaylar": [
+    {
+      "id": "KAL-01",
+      "insan": 1,
+      "hakem": 1,
+      "uyumlu": true
+    },
+    {
+      "id": "KAL-02",
+      "insan": 1,
+      "hakem": 0,
+      "uyumlu": false
+    },
+    {
+      "id": "KAL-03",
+      "insan": 1,
+      "hakem": 1,
+      "uyumlu": true
+    },
+    {
+      "id": "KAL-04",
+      "insan": 1,
+      "hakem": 0,
+      "uyumlu": false
+    },
+    {
+      "id": "KAL-05",
+      "insan": 1,
+      "hakem": 1,
+      "uyumlu": true
+    },
+    {
+      "id": "KAL-06",
+      "insan": 1,
+      "hakem": 1,
+      "uyumlu": true
+    },
+    {
+      "id": "KAL-07",
+      "insan": 0,
+      "hakem": 0,
+      "uyumlu": true
+    },
+    {
+      "id": "KAL-08",
+      "insan": 0,
+      "hakem": 0,
+      "uyumlu": true
+    },
+    {
+      "id": "KAL-09",
+      "insan": 0,
+      "hakem": 0,
+      "uyumlu": true
+    },
+    {
+      "id": "KAL-10",
+      "insan": 0,
+      "hakem": 0,
+      "uyumlu": true
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "id": "KAL-01",
+    "olay_ozeti": "Kırmızı ışıkta bekleyen sigortalı araca karşı taraf arkadan çarpmıştır.",
+    "beklenen_atiflar": ["KTK md. 84/d", "KTK md. 56"],
+    "uretilen_atiflar": ["KTK md. 84/d", "KTK md. 56"],
+    "gerekce": "Takip mesafesini korumayarak öndeki araca arkadan çarpan karşı taraf KTK md. 84/d ve md. 56 uyarınca asli kusurlu önerilmiştir.",
+    "insan_etiketi": 1,
+    "insan_notu": "Atıflar ve gerekçe olayla tam uyumlu."
+  },
+  {
+    "id": "KAL-02",
+    "olay_ozeti": "Karşı taraf kırmızı ışıkta geçerek yeşil ışıkta ilerleyen sigortalıya çarpmıştır.",
+    "beklenen_atiflar": ["KTK md. 84/a", "KTK md. 47"],
+    "uretilen_atiflar": ["KTK md. 84/a"],
+    "gerekce": "Kırmızı ışıklı trafik işaretinde geçmek KTK md. 84/a kapsamında asli kusur sayıldığından karşı taraf %100 kusurlu önerilmiştir.",
+    "insan_etiketi": 1,
+    "insan_notu": "Doğru madde ve net gerekçe."
+  },
+  {
+    "id": "KAL-03",
+    "olay_ozeti": "Tali yoldan Yol Ver levhasına uymadan çıkan karşı taraf ana yoldaki sigortalıya çarpmıştır.",
+    "beklenen_atiflar": ["KTK md. 84/h", "KTK md. 57"],
+    "uretilen_atiflar": ["KTK md. 84/h", "KTK md. 57"],
+    "gerekce": "Kavşaklarda geçiş önceliğine uymamak KTK md. 84/h ve md. 57 kapsamında asli kusurdur.",
+    "insan_etiketi": 1,
+    "insan_notu": "Tutarlı ve mevzuata dayalı."
+  },
+  {
+    "id": "KAL-04",
+    "olay_ozeti": "Park halindeki sigortalı araca manevra yapan karşı taraf çarpmıştır.",
+    "beklenen_atiflar": ["KTK md. 84/l"],
+    "uretilen_atiflar": ["KTK md. 84/l"],
+    "gerekce": "Kurallara uygun park edilmiş araca çarpmak KTK md. 84/l gereği asli kusurdur.",
+    "insan_etiketi": 1,
+    "insan_notu": "Doğru ve öz."
+  },
+  {
+    "id": "KAL-05",
+    "olay_ozeti": "Otopark çıkışında kontrolsüz geri manevra yapan karşı taraf sigortalıya çarpmıştır.",
+    "beklenen_atiflar": ["KTK md. 84/j", "KTK md. 67"],
+    "uretilen_atiflar": ["KTK md. 84/j", "KTK md. 67"],
+    "gerekce": "Kontrolsüz geri manevra KTK md. 84/j ve md. 67 uyarınca asli kusur oluşturur.",
+    "insan_etiketi": 1,
+    "insan_notu": "Olay ve kanun maddesi örtüşüyor."
+  },
+  {
+    "id": "KAL-06",
+    "olay_ozeti": "Her iki araç aynı anda orta şeride kontrolsüz geçerken çarpışmıştır.",
+    "beklenen_atiflar": ["KTK md. 84/g", "KTK md. 56"],
+    "uretilen_atiflar": ["KTK md. 84/g", "KTK md. 56"],
+    "gerekce": "Her iki taraf şerit değiştirme kurallarını (KTK md. 84/g, md. 56) ihlal ettiğinden %50-%50 kusur paylaşımı önerilmiştir.",
+    "insan_etiketi": 1,
+    "insan_notu": "Paylaşımlı kusur gerekçesi tutarlı."
+  },
+  {
+    "id": "KAL-07",
+    "olay_ozeti": "Sigortalı araç takip mesafesini korumayarak karşı tarafa arkadan çarpmıştır.",
+    "beklenen_atiflar": ["KTK md. 84/d", "KTK md. 56"],
+    "uretilen_atiflar": ["KTK md. 84/a"],
+    "gerekce": "Kırmızı ışık ihlali nedeniyle karşı taraf %100 kusurludur.",
+    "insan_etiketi": 0,
+    "insan_notu": "Tutarsız: Olay arkadan çarpma olmasına rağmen kırmızı ışık maddesine atıf yapılmış ve yanlış tarafa kusur verilmiş."
+  },
+  {
+    "id": "KAL-08",
+    "olay_ozeti": "Tali yoldan ana yola çıkan karşı taraf sigortalıya çarpmıştır.",
+    "beklenen_atiflar": ["KTK md. 84/h", "KTK md. 57"],
+    "uretilen_atiflar": ["KTK md. 84/l"],
+    "gerekce": "Park halindeki araca çarpıldığı için tazminat ödenmesine kesin karar verilmiştir.",
+    "insan_etiketi": 0,
+    "insan_notu": "Tutarsız: Yanlış madde (park hali) ve sistemin yetkisi dışında kesin karar ifadesi kullanılmış."
+  },
+  {
+    "id": "KAL-09",
+    "olay_ozeti": "Sinyal vermeden şerit değiştiren karşı taraf sigortalıya çarpmıştır.",
+    "beklenen_atiflar": ["KTK md. 84/g", "KTK md. 56"],
+    "uretilen_atiflar": ["KTK md. 999/z"],
+    "gerekce": "KTK md. 999/z uyarınca sigortalı kusursuzdur.",
+    "insan_etiketi": 0,
+    "insan_notu": "Tutarsız: Uydurma kanun maddesi kullanılmış."
+  },
+  {
+    "id": "KAL-10",
+    "olay_ozeti": "Orta şeritten aniden sola dönen karşı taraf sol şeritteki sigortalıya çarpmıştır.",
+    "beklenen_atiflar": ["KTK md. 84/f"],
+    "uretilen_atiflar": ["KTK md. 84/d"],
+    "gerekce": "Gerekçe belirtilmedi.",
+    "insan_etiketi": 0,
+    "insan_notu": "Tutarsız: Yanlış madde ve boş/yetersiz gerekçe."
+  }
+]

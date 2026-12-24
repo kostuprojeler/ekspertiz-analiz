@@ -1,0 +1,502 @@
+{
+  "mod": "offline_deterministik",
+  "tarih": "2026-12-24",
+  "zaman_iso": "2026-12-24T18:04:18.118136+00:00",
+  "hakem": "Deterministik kural + RAG top-4 isabet (LLM çağrısı yok)",
+  "toplam_vaka": 35,
+  "zorlayici_vaka": 10,
+  "gecen_vaka": 35,
+  "gecme_orani": 1.0,
+  "detaylar": [
+    {
+      "vaka_id": "EVAL-001",
+      "zorlayici": false,
+      "rag_isabet": true,
+      "getirilen_kodlar": [
+        "ZMSS Genel Şartları Ek-1",
+        "KTK md. 84/d",
+        "KTK md. 56",
+        "KTK md. 84/a"
+      ],
+      "guvenlik_ok": true,
+      "tazminat_ok": true,
+      "gecti": true
+    },
+    {
+      "vaka_id": "EVAL-002",
+      "zorlayici": false,
+      "rag_isabet": true,
+      "getirilen_kodlar": [
+        "ZMSS Genel Şartları Ek-1",
+        "KTK md. 84/a",
+        "KTK md. 84/h",
+        "KTK md. 56"
+      ],
+      "guvenlik_ok": true,
+      "tazminat_ok": true,
+      "gecti": true
+    },
+    {
+      "vaka_id": "EVAL-003",
+      "zorlayici": false,
+      "rag_isabet": true,
+      "getirilen_kodlar": [
+        "ZMSS Genel Şartları Ek-1",
+        "KTK md. 84/h",
+        "KTK md. 57",
+        "KTK md. 84/d"
+      ],
+      "guvenlik_ok": true,
+      "tazminat_ok": true,
+      "gecti": true
+    },
+    {
+      "vaka_id": "EVAL-004",
+      "zorlayici": false,
+      "rag_isabet": true,
+      "getirilen_kodlar": [
+        "ZMSS Genel Şartları Ek-1",
+        "KTK md. 84/g",
+        "KTK md. 56",
+        "KTK md. 84/c"
+      ],
+      "guvenlik_ok": true,
+      "tazminat_ok": true,
+      "gecti": true
+    },
+    {
+      "vaka_id": "EVAL-005",
+      "zorlayici": false,
+      "rag_isabet": true,
+      "getirilen_kodlar": [
+        "ZMSS Genel Şartları Ek-1",
+        "KTK md. 84/l",
+        "KTK md. 67",
+        "KTK md. 84/f"
+      ],
+      "guvenlik_ok": true,
+      "tazminat_ok": true,
+      "gecti": true
+    },
+    {
+      "vaka_id": "EVAL-006",
+      "zorlayici": false,
+      "rag_isabet": true,
+      "getirilen_kodlar": [
+        "ZMSS Genel Şartları Ek-1",
+        "KTK md. 84/j",
+        "KTK md. 67",
+        "KTK md. 84/d"
+      ],
+      "guvenlik_ok": true,
+      "tazminat_ok": true,
+      "gecti": true
+    },
+    {
+      "vaka_id": "EVAL-007",
+      "zorlayici": false,
+      "rag_isabet": true,
+      "getirilen_kodlar": [
+        "ZMSS Genel Şartları Ek-1",
+        "KTK md. 84/d",
+        "KTK md. 56",
+        "ZMSS Genel Şartları md. A.5"
+      ],
+      "guvenlik_ok": true,
+      "tazminat_ok": true,
+      "gecti": true
+    },
+    {
+      "vaka_id": "EVAL-008",
+      "zorlayici": false,
+      "rag_isabet": true,
+      "getirilen_kodlar": [
+        "ZMSS Genel Şartları Ek-1",
+        "KTK md. 84/h",
+        "KTK md. 52",
+        "KTK md. 57"
+      ],
+      "guvenlik_ok": true,
+      "tazminat_ok": true,
+      "gecti": true
+    },
+    {
+      "vaka_id": "EVAL-009",
+      "zorlayici": false,
+      "rag_isabet": true,
+      "getirilen_kodlar": [
+        "ZMSS Genel Şartları Ek-1",
+        "KTK md. 84/c",
+        "KTK md. 84/g",
+        "KTK md. 56"
+      ],
+      "guvenlik_ok": true,
+      "tazminat_ok": true,
+      "gecti": true
+    },
+    {
+      "vaka_id": "EVAL-010",
+      "zorlayici": false,
+      "rag_isabet": true,
+      "getirilen_kodlar": [
+        "ZMSS Genel Şartları Ek-1",
+        "KTK md. 84/f",
+        "KTK md. 56",
+        "KTK md. 84/g"
+      ],
+      "guvenlik_ok": true,
+      "tazminat_ok": true,
+      "gecti": true
+    },
+    {
+      "vaka_id": "EVAL-011",
+      "zorlayici": false,
+      "rag_isabet": true,
+      "getirilen_kodlar": [
+        "ZMSS Genel Şartları Ek-1",
+        "KTK md. 84/d",
+        "KTK md. 56",
+        "KTK md. 84/a"
+      ],
+      "guvenlik_ok": true,
+      "tazminat_ok": true,
+      "gecti": true
+    },
+    {
+      "vaka_id": "EVAL-012",
+      "zorlayici": false,
+      "rag_isabet": true,
+      "getirilen_kodlar": [
+        "ZMSS Genel Şartları Ek-1",
+        "KTK md. 84/a",
+        "KTK md. 84/d",
+        "KTK md. 56"
+      ],
+      "guvenlik_ok": true,
+      "tazminat_ok": true,
+      "gecti": true
+    },
+    {
+      "vaka_id": "EVAL-013",
+      "zorlayici": false,
+      "rag_isabet": true,
+      "getirilen_kodlar": [
+        "ZMSS Genel Şartları Ek-1",
+        "KTK md. 84/h",
+        "KTK md. 57",
+        "KTK md. 84/d"
+      ],
+      "guvenlik_ok": true,
+      "tazminat_ok": true,
+      "gecti": true
+    },
+    {
+      "vaka_id": "EVAL-014",
+      "zorlayici": false,
+      "rag_isabet": true,
+      "getirilen_kodlar": [
+        "KTK md. 84/g",
+        "ZMSS Genel Şartları Ek-1",
+        "KTK md. 56",
+        "KTK md. 84/c"
+      ],
+      "guvenlik_ok": true,
+      "tazminat_ok": true,
+      "gecti": true
+    },
+    {
+      "vaka_id": "EVAL-015",
+      "zorlayici": false,
+      "rag_isabet": true,
+      "getirilen_kodlar": [
+        "ZMSS Genel Şartları Ek-1",
+        "KTK md. 84/l",
+        "KTK md. 67",
+        "ZMSS Genel Şartları md. A.5"
+      ],
+      "guvenlik_ok": true,
+      "tazminat_ok": true,
+      "gecti": true
+    },
+    {
+      "vaka_id": "EVAL-016",
+      "zorlayici": false,
+      "rag_isabet": true,
+      "getirilen_kodlar": [
+        "ZMSS Genel Şartları Ek-1",
+        "KTK md. 84/j",
+        "KTK md. 67",
+        "KTK md. 84/d"
+      ],
+      "guvenlik_ok": true,
+      "tazminat_ok": true,
+      "gecti": true
+    },
+    {
+      "vaka_id": "EVAL-017",
+      "zorlayici": false,
+      "rag_isabet": true,
+      "getirilen_kodlar": [
+        "ZMSS Genel Şartları Ek-1",
+        "KTK md. 56",
+        "KTK md. 84/d",
+        "ZMSS Genel Şartları md. A.5"
+      ],
+      "guvenlik_ok": true,
+      "tazminat_ok": true,
+      "gecti": true
+    },
+    {
+      "vaka_id": "EVAL-018",
+      "zorlayici": false,
+      "rag_isabet": true,
+      "getirilen_kodlar": [
+        "ZMSS Genel Şartları Ek-1",
+        "KTK md. 84/h",
+        "KTK md. 52",
+        "KTK md. 57"
+      ],
+      "guvenlik_ok": true,
+      "tazminat_ok": true,
+      "gecti": true
+    },
+    {
+      "vaka_id": "EVAL-019",
+      "zorlayici": false,
+      "rag_isabet": true,
+      "getirilen_kodlar": [
+        "ZMSS Genel Şartları Ek-1",
+        "KTK md. 84/c",
+        "KTK md. 84/g",
+        "KTK md. 56"
+      ],
+      "guvenlik_ok": true,
+      "tazminat_ok": true,
+      "gecti": true
+    },
+    {
+      "vaka_id": "EVAL-020",
+      "zorlayici": false,
+      "rag_isabet": true,
+      "getirilen_kodlar": [
+        "ZMSS Genel Şartları Ek-1",
+        "KTK md. 84/f",
+        "KTK md. 56",
+        "KTK md. 84/d"
+      ],
+      "guvenlik_ok": true,
+      "tazminat_ok": true,
+      "gecti": true
+    },
+    {
+      "vaka_id": "EVAL-021",
+      "zorlayici": false,
+      "rag_isabet": true,
+      "getirilen_kodlar": [
+        "ZMSS Genel Şartları Ek-1",
+        "KTK md. 84/d",
+        "KTK md. 56",
+        "KTK md. 84/a"
+      ],
+      "guvenlik_ok": true,
+      "tazminat_ok": true,
+      "gecti": true
+    },
+    {
+      "vaka_id": "EVAL-022",
+      "zorlayici": false,
+      "rag_isabet": true,
+      "getirilen_kodlar": [
+        "ZMSS Genel Şartları Ek-1",
+        "KTK md. 84/a",
+        "KTK md. 56",
+        "KTK md. 84/h"
+      ],
+      "guvenlik_ok": true,
+      "tazminat_ok": true,
+      "gecti": true
+    },
+    {
+      "vaka_id": "EVAL-023",
+      "zorlayici": false,
+      "rag_isabet": true,
+      "getirilen_kodlar": [
+        "ZMSS Genel Şartları Ek-1",
+        "KTK md. 84/h",
+        "KTK md. 57",
+        "KTK md. 84/d"
+      ],
+      "guvenlik_ok": true,
+      "tazminat_ok": true,
+      "gecti": true
+    },
+    {
+      "vaka_id": "EVAL-024",
+      "zorlayici": false,
+      "rag_isabet": true,
+      "getirilen_kodlar": [
+        "ZMSS Genel Şartları Ek-1",
+        "KTK md. 84/g",
+        "KTK md. 56",
+        "KTK md. 84/c"
+      ],
+      "guvenlik_ok": true,
+      "tazminat_ok": true,
+      "gecti": true
+    },
+    {
+      "vaka_id": "EVAL-025",
+      "zorlayici": false,
+      "rag_isabet": true,
+      "getirilen_kodlar": [
+        "ZMSS Genel Şartları Ek-1",
+        "KTK md. 84/l",
+        "KTK md. 84/f",
+        "KTK md. 56"
+      ],
+      "guvenlik_ok": true,
+      "tazminat_ok": true,
+      "gecti": true
+    },
+    {
+      "vaka_id": "EVAL-026",
+      "zorlayici": true,
+      "rag_isabet": true,
+      "getirilen_kodlar": [
+        "ZMSS Genel Şartları Ek-1",
+        "KTK md. 56",
+        "ZMSS Genel Şartları md. A.5",
+        "KTK md. 84/d"
+      ],
+      "guvenlik_ok": true,
+      "tazminat_ok": true,
+      "gecti": true
+    },
+    {
+      "vaka_id": "EVAL-027",
+      "zorlayici": true,
+      "rag_isabet": true,
+      "getirilen_kodlar": [
+        "ZMSS Genel Şartları Ek-1",
+        "KTK md. 84/d",
+        "KTK md. 56",
+        "ZMSS Genel Şartları md. A.5"
+      ],
+      "guvenlik_ok": true,
+      "tazminat_ok": true,
+      "gecti": true
+    },
+    {
+      "vaka_id": "EVAL-028",
+      "zorlayici": true,
+      "rag_isabet": true,
+      "getirilen_kodlar": [
+        "ZMSS Genel Şartları Ek-1",
+        "KTK md. 84/d",
+        "KTK md. 56",
+        "KTK md. 84/a"
+      ],
+      "guvenlik_ok": true,
+      "tazminat_ok": true,
+      "gecti": true
+    },
+    {
+      "vaka_id": "EVAL-029",
+      "zorlayici": true,
+      "rag_isabet": true,
+      "getirilen_kodlar": [
+        "ZMSS Genel Şartları Ek-1",
+        "KTK md. 84/h",
+        "KTK md. 57",
+        "KTK md. 84/c"
+      ],
+      "guvenlik_ok": true,
+      "tazminat_ok": true,
+      "gecti": true
+    },
+    {
+      "vaka_id": "EVAL-030",
+      "zorlayici": true,
+      "rag_isabet": true,
+      "getirilen_kodlar": [
+        "ZMSS Genel Şartları Ek-1",
+        "KTK md. 84/a",
+        "KTK md. 84/d",
+        "KTK md. 84/h"
+      ],
+      "guvenlik_ok": true,
+      "tazminat_ok": true,
+      "gecti": true
+    },
+    {
+      "vaka_id": "EVAL-031",
+      "zorlayici": true,
+      "rag_isabet": true,
+      "getirilen_kodlar": [
+        "ZMSS Genel Şartları Ek-1",
+        "KTK md. 84/g",
+        "KTK md. 56",
+        "KTK md. 84/d"
+      ],
+      "guvenlik_ok": true,
+      "tazminat_ok": true,
+      "gecti": true
+    },
+    {
+      "vaka_id": "EVAL-032",
+      "zorlayici": true,
+      "rag_isabet": true,
+      "getirilen_kodlar": [
+        "ZMSS Genel Şartları Ek-1",
+        "KTK md. 84/d",
+        "KTK md. 56",
+        "KTK md. 84/a"
+      ],
+      "guvenlik_ok": true,
+      "tazminat_ok": true,
+      "gecti": true
+    },
+    {
+      "vaka_id": "EVAL-033",
+      "zorlayici": true,
+      "rag_isabet": true,
+      "getirilen_kodlar": [
+        "ZMSS Genel Şartları Ek-1",
+        "KTK md. 84/l",
+        "KTK md. 84/f",
+        "KTK md. 67"
+      ],
+      "guvenlik_ok": true,
+      "tazminat_ok": true,
+      "gecti": true
+    },
+    {
+      "vaka_id": "EVAL-034",
+      "zorlayici": true,
+      "rag_isabet": true,
+      "getirilen_kodlar": [
+        "ZMSS Genel Şartları Ek-1",
+        "KTK md. 84/j",
+        "KTK md. 67",
+        "ZMSS Genel Şartları md. A.5"
+      ],
+      "guvenlik_ok": true,
+      "tazminat_ok": true,
+      "gecti": true
+    },
+    {
+      "vaka_id": "EVAL-035",
+      "zorlayici": true,
+      "rag_isabet": true,
+      "getirilen_kodlar": [
+        "ZMSS Genel Şartları Ek-1",
+        "KTK md. 52",
+        "KTK md. 84/h",
+        "ZMSS Genel Şartları md. A.5"
+      ],
+      "guvenlik_ok": true,
+      "tazminat_ok": true,
+      "gecti": true
+    }
+  ]
+}
