@@ -2,6 +2,8 @@
 
 [![CI](https://github.com/sektor-kampuste-git/EkspertizAnaliz-Kostu-240501007-240501028/actions/workflows/ci.yml/badge.svg)](https://github.com/sektor-kampuste-git/EkspertizAnaliz-Kostu-240501007-240501028/actions/workflows/ci.yml)
 
+> **CI notu:** Yerelde son `pytest` sonucu: **28 passed** (25.12.2026).
+
 Trafik kazası sonrası sigorta hasar dosyalarını ön incelemeden geçiren web uygulaması. Yüklenen kaza tutanağı ve ekspertiz raporu metninden plaka, taraflar ve hasar kalemlerini çıkarır; Türkçe mevzuat derlemine atıfla kusur oranı **önerisi** üretir ve tazminat ön hesabını deterministik Python koduyla yapar.
 
 Sistem karar vermez, öneri üretir; nihai karar hasar uzmanındadır.
